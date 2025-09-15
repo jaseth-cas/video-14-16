@@ -1,0 +1,14 @@
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\bin\Debug\net8.0\ejemploIF.exe
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\bin\Debug\net8.0\ejemploIF.deps.json
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\bin\Debug\net8.0\ejemploIF.runtimeconfig.json
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\bin\Debug\net8.0\ejemploIF.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\bin\Debug\net8.0\ejemploIF.pdb
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\ejemploIF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\ejemploIF.AssemblyInfoInputs.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\ejemploIF.AssemblyInfo.cs
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\ejemploIF.csproj.CoreCompileInputs.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\ejemploIF.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\refint\ejemploIF.dll
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\ejemploIF.pdb
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\ejemploIF.genruntimeconfig.cache
+C:\Users\Jaseth\OneDrive - Universidad Tecnológica de Panamá\Software IV\Practica\Tarea_14-16\ejemploIF\ejemploIF\obj\Debug\net8.0\ref\ejemploIF.dll
